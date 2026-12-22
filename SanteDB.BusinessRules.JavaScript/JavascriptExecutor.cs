@@ -392,7 +392,7 @@ namespace SanteDB.BusinessRules.JavaScript
 
                 this.m_tracer.TraceVerbose("JavaScript Invoke Trigger {0} on {1}", triggerName, sdata["$type"]);
 
-                var callList = this.GetCallList(this.m_binder.BindToType("SanteDB.Core.Model, Version=1.1.0.0", sdata["$type"].ToString()), triggerName);
+                var callList = this.GetCallList(this.m_binder.BindToType(null, sdata["$type"].ToString()), triggerName);
                 var retVal = data;
 
                 if (callList.Any())
